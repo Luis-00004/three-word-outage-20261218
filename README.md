@@ -10,16 +10,16 @@ deadline 20 Dec 2026 06:00 WIB, fee $0).
 
 ## The alert
 
-> Prod Is Decorative (please do not touch, it's load-bearing)
+> Pager Won Custody (it gets us every weekend)
 
 ## Why it's funny
 
-The three-word alert itself is pure deadpan disaster: production has been
-demoted to decoration. The parenthetical is the team's resignation letter in
-miniature — prod is so fragile it belongs in a museum behind glass, yet
-somehow that same untouchable exhibit is load-bearing. Nobody is fixing it,
-nobody is even touching it; the whole outage response is a polite museum
-sign and collective surrender.
+The three-word alert itself is pure deadpan disaster: the outage pager has
+won custody, like a court ruling nobody on the team got to appeal. The
+parenthetical is the resignation — the pager gets the team every weekend,
+so weekends no longer belong to anyone with a pulse. Nobody is fixing
+production or winning their free time back; the whole outage response is
+accepting the custody schedule and collective surrender.
 
 ## Run
 
