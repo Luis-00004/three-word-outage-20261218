@@ -8,7 +8,7 @@ output path given as the first command-line argument (for local testing).
 import sys
 from pathlib import Path
 
-ENTRY = "Prod Is Decorative (please do not touch, it's load-bearing)"
+ENTRY = "Pager Won Custody (it gets us every weekend)"
 
 
 def self_check(entry: str) -> None:
